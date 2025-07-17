@@ -1,12 +1,16 @@
 export default function Home() {
   return (
-    <main className="p-6 min-h-screen bg-gray-950 text-green-300 flex flex-col items-center justify-center">
-      <h1 className="text-4xl font-bold">🌐 Welcome to LINQ2</h1>
-      <p className="mt-4 text-lg">An AI Platform by #MrGGTP — Built From Truth.</p>
-      <div className="mt-6 flex gap-4">
-        <a href="/trial" className="px-6 py-3 bg-green-600 text-black font-bold rounded hover:bg-green-400 transition">Start Free Trial</a>
-        <a href="/paywall" className="px-6 py-3 border border-green-500 rounded hover:bg-green-800 transition">Login & Subscribe</a>
+    <div className="bg-black text-lime-400 min-h-screen p-6 font-mono">
+      <h1 className="text-3xl">🧠 AiKre8tive Ops Console</h1>
+      <p className="mt-4">Welcome to your AI deployment dashboard.</p>
+      <ul className="list-disc ml-6 mt-4 space-y-2">
+        <li>🎙️ WhisperSync: <span id="whisper-status">Active</span></li>
+        <li>🖥️ Terminal: <span id="term-status">Live</span></li>
+        <li>👽 Planetary Agents: <span id="agent-status">Online</span></li>
+      </ul>
+      <div className="mt-6">
+        <a className="text-blue-400 underline" href="https://github.com/TheKre8tive">View Repo</a>
       </div>
-    </main>
+    </div>
   );
 }
