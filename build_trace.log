@@ -1,0 +1,32 @@
+
+
+=== Build started at 2025-07-16T21:15:07.695078 ===
+
+> ai-creative-stargate@0.1.0 build
+> next build
+
+   ▲ Next.js 15.3.5
+
+   Linting and checking validity of types ...
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 10.0s
+   Collecting page data ...
+   Generating static pages (0/3) ...
+ ✓ Generating static pages (3/3)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (pages)                                Size  First Load JS
+┌ ○ / (988 ms)                              389 B        81.8 kB
+└ ○ /404                                    205 B        81.6 kB
++ First Load JS shared by all             81.4 kB
+  ├ chunks/framework-ef64c3f5a0359616.js  45.3 kB
+  ├ chunks/main-4a553868b54d1b4c.js       35.2 kB
+  └ other shared chunks (total)             993 B
+
+○  (Static)  prerendered as static content
+
+
+=== Build ended at 2025-07-16T21:17:11.866107 ===
+🧠 Parsed: 
+⚠️ No valid trigger in voice input.
