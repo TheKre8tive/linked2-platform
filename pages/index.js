@@ -14,3 +14,5 @@ export default function Home() {
     </div>
   );
 }
+
+<a href="https://github.com/TheKre8tive/Linked2-platform.git" target="_blank" rel="noopener noreferrer" className="text-blue-400 underline mt-4 block">View Code on GitHub</a>
